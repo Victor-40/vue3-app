@@ -1,15 +1,19 @@
 <script setup>
-import Button from "./components/Button.vue"
+import Stat from "./components/Stat.vue";
+import CitySelect from "./components/CitySelect.vue";
+
+const data = {
+  label: "Влажность",
+  stat: "90%",
+};
 </script>
 
 <template>
-<header>Logo</header>
-<Button>
-  <template #icon>+</template>
-  Сохранить
-</Button>
-<main>Content</main>
+  <main class="main">
+    <Stat v-bind="data" />
+    <Stat label="Осадки" stat="0%" />
+    <CitySelect/>
+  </main>
 </template>
 
-<style scoped>
-</style>
+<style scoped></style>
