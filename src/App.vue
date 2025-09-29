@@ -1,13 +1,14 @@
 <script setup>
-let a = 10;
-let b = 'hvgsdkjh'
-const color = "red"
+import Button from "./components/Button.vue"
 </script>
 
 <template>
-  <header :class="color">Лого {{ a }}</header>
-  <main>Привет! {{ b }}</main>
-  <footer >Футер</footer>
+<header>Logo</header>
+<Button>
+  <template #icon>+</template>
+  Сохранить
+</Button>
+<main>Content</main>
 </template>
 
 <style scoped>
